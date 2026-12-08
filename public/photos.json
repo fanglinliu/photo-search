@@ -1,0 +1,1933 @@
+[
+  {
+    "id": "dolomite-peaks",
+    "title": "Dolomite Peaks",
+    "tags": [
+      "mountains",
+      "cliffs",
+      "Italy",
+      "Alps",
+      "peaks"
+    ],
+    "category": "Nature",
+    "src": "images/dolomite-peaks.jpg",
+    "width": 850,
+    "height": 472,
+    "creator": "Simo Räsänen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_della_Rienza_and_Tre_Cime_di_Lavaredo_from_Alpe_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg"
+  },
+  {
+    "id": "kingfisher",
+    "title": "Common Kingfisher",
+    "tags": [
+      "birds",
+      "blue",
+      "feathers",
+      "kingfisher",
+      "wildlife",
+      "beak"
+    ],
+    "category": "Wildlife",
+    "src": "images/kingfisher.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_(Alcedo_atthis_ispida)_female.jpg"
+  },
+  {
+    "id": "taj-mahal",
+    "title": "The Taj Mahal",
+    "tags": [
+      "India",
+      "Agra",
+      "mausoleum",
+      "symmetry",
+      "reflection",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/taj-mahal.jpg",
+    "width": 850,
+    "height": 559,
+    "creator": "© Yann Forget / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
+  },
+  {
+    "id": "pillars-of-creation",
+    "title": "Pillars of Creation",
+    "tags": [
+      "nebula",
+      "stars",
+      "night sky",
+      "Webb",
+      "dust",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/pillars-of-creation.jpg",
+    "width": 491,
+    "height": 850,
+    "creator": "SCIENCE: NASA, ESA, CSA, STScI; IMAGE PROCESSING: Joseph DePasquale (STScI), Anton M. Koekemoer (STScI), Alyssa Pagan (STScI)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillars_of_Creation_(NIRCam_Image).jpg"
+  },
+  {
+    "id": "strawberries",
+    "title": "Fresh Strawberries",
+    "tags": [
+      "fruit",
+      "berries",
+      "red",
+      "summer",
+      "sweet"
+    ],
+    "category": "Food",
+    "src": "images/strawberries.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "W.carter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Still_life_with_strawberries_in_a_crystal_bowl.jpg"
+  },
+  {
+    "id": "moraine-lake",
+    "title": "Moraine Lake",
+    "tags": [
+      "mountains",
+      "lake",
+      "reflection",
+      "forest",
+      "Canadian Rockies",
+      "Canada"
+    ],
+    "category": "Nature",
+    "src": "images/moraine-lake.jpg",
+    "width": 1280,
+    "height": 960,
+    "creator": "Gorgo",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg"
+  },
+  {
+    "id": "colosseum",
+    "title": "The Colosseum",
+    "tags": [
+      "Rome",
+      "Italy",
+      "roman",
+      "ancient",
+      "amphitheater",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/colosseum.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "© Anil Öztas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg"
+  },
+  {
+    "id": "skogafoss",
+    "title": "Skógafoss",
+    "tags": [
+      "waterfall",
+      "Iceland",
+      "mist",
+      "river",
+      "green",
+      "cliffs"
+    ],
+    "category": "Nature",
+    "src": "images/skogafoss.jpg",
+    "width": 850,
+    "height": 454,
+    "creator": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sk%C3%B3gafoss_July_2014.JPG"
+  },
+  {
+    "id": "red-fox",
+    "title": "Red Fox",
+    "tags": [
+      "fox",
+      "mammal",
+      "fur",
+      "orange",
+      "wildlife",
+      "portrait"
+    ],
+    "category": "Wildlife",
+    "src": "images/red-fox.jpg",
+    "width": 850,
+    "height": 614,
+    "creator": "Gregory \"Slobirdr\" Smith",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg"
+  },
+  {
+    "id": "golden-gate-bridge",
+    "title": "Golden Gate Bridge",
+    "tags": [
+      "bridge",
+      "San Francisco",
+      "California",
+      "bay",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/golden-gate-bridge.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_at_sunset_1.jpg"
+  },
+  {
+    "id": "blueberries",
+    "title": "Fresh Blueberries",
+    "tags": [
+      "fruit",
+      "berries",
+      "blue",
+      "summer",
+      "sweet"
+    ],
+    "category": "Food",
+    "src": "images/blueberries.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dish_of_blueberries.jpg"
+  },
+  {
+    "id": "carina-nebula",
+    "title": "Cosmic Cliffs",
+    "tags": [
+      "nebula",
+      "stars",
+      "night sky",
+      "Webb",
+      "dust",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/carina-nebula.jpg",
+    "width": 850,
+    "height": 295,
+    "creator": "NASA, ESA, CSA, and STScI",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E2%80%9CCosmic_Cliffs%E2%80%9D_in_the_Carina_Nebula_(NIRCam_and_MIRI_Composite_Image)_(weic2205b).jpg"
+  },
+  {
+    "id": "antelope-canyon",
+    "title": "Antelope Canyon",
+    "tags": [
+      "desert",
+      "canyon",
+      "sandstone",
+      "rocks",
+      "Arizona"
+    ],
+    "category": "Nature",
+    "src": "images/antelope-canyon.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Uploaded by Meckimac",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_Antelope_Canyon_478.jpg"
+  },
+  {
+    "id": "atlantic-puffin",
+    "title": "Atlantic Puffin",
+    "tags": [
+      "birds",
+      "seabird",
+      "beak",
+      "puffin",
+      "wildlife",
+      "feathers"
+    ],
+    "category": "Wildlife",
+    "src": "images/atlantic-puffin.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Romaniviatores",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:02_Atlantic_puffin_on_Treshnish_Isles_by_Romaniviatores.jpg"
+  },
+  {
+    "id": "sydney-opera-house",
+    "title": "Sydney Opera House",
+    "tags": [
+      "Sydney",
+      "Australia",
+      "harbor",
+      "opera",
+      "buildings",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/sydney-opera-house.jpg",
+    "width": 850,
+    "height": 470,
+    "creator": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg"
+  },
+  {
+    "id": "blood-oranges",
+    "title": "Blood Oranges",
+    "tags": [
+      "fruit",
+      "citrus",
+      "orange",
+      "red",
+      "slices"
+    ],
+    "category": "Food",
+    "src": "images/blood-oranges.jpg",
+    "width": 850,
+    "height": 443,
+    "creator": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blood_orange_slice.jpg"
+  },
+  {
+    "id": "earthrise",
+    "title": "Earthrise",
+    "tags": [
+      "Earth",
+      "Moon",
+      "astronomy",
+      "NASA",
+      "Apollo",
+      "orbit"
+    ],
+    "category": "Space",
+    "src": "images/earthrise.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "NASA/Bill Anders",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+  },
+  {
+    "id": "dunes-of-sossusvlei",
+    "title": "Dunes of Sossusvlei",
+    "tags": [
+      "desert",
+      "sand",
+      "dunes",
+      "Namibia",
+      "orange",
+      "landscape"
+    ],
+    "category": "Nature",
+    "src": "images/dunes-of-sossusvlei.jpg",
+    "width": 850,
+    "height": 464,
+    "creator": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg"
+  },
+  {
+    "id": "bengal-tiger",
+    "title": "Bengal Tiger",
+    "tags": [
+      "tiger",
+      "cats",
+      "stripes",
+      "India",
+      "fur",
+      "mammal"
+    ],
+    "category": "Wildlife",
+    "src": "images/bengal-tiger.jpg",
+    "width": 850,
+    "height": 617,
+    "creator": "Koshy Koshy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Tiger_Ranthambhore.jpg"
+  },
+  {
+    "id": "pomegranate",
+    "title": "Pomegranate",
+    "tags": [
+      "fruit",
+      "seeds",
+      "red",
+      "sweet",
+      "fresh"
+    ],
+    "category": "Food",
+    "src": "images/pomegranate.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg"
+  },
+  {
+    "id": "blue-marble",
+    "title": "The Blue Marble",
+    "tags": [
+      "Earth",
+      "planet",
+      "globe",
+      "NASA",
+      "Apollo",
+      "oceans"
+    ],
+    "category": "Space",
+    "src": "images/blue-marble.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "Harrison Schmitt / Apollo 17",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+  },
+  {
+    "id": "jokulsarlon",
+    "title": "Jökulsárlón",
+    "tags": [
+      "ice",
+      "icebergs",
+      "glacier",
+      "water",
+      "Iceland",
+      "blue"
+    ],
+    "category": "Nature",
+    "src": "images/jokulsarlon.jpg",
+    "width": 850,
+    "height": 562,
+    "creator": "Kenneth Muir",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jokulsarlon_lake,_Iceland.jpg"
+  },
+  {
+    "id": "african-elephant",
+    "title": "African Elephant",
+    "tags": [
+      "elephant",
+      "africa",
+      "safari",
+      "mammals",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/african-elephant.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg"
+  },
+  {
+    "id": "notre-dame",
+    "title": "Notre-Dame de Paris",
+    "tags": [
+      "Paris",
+      "France",
+      "cathedral",
+      "church",
+      "gothic",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/notre-dame.jpg",
+    "width": 637,
+    "height": 850,
+    "creator": "Freepenguin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Notre-Dame_cathedral_exterior,_west_facade_01.jpg"
+  },
+  {
+    "id": "kiwifruit",
+    "title": "Kiwifruit",
+    "tags": [
+      "fruit",
+      "green",
+      "seeds",
+      "slices",
+      "fresh"
+    ],
+    "category": "Food",
+    "src": "images/kiwifruit.jpg",
+    "width": 850,
+    "height": 505,
+    "creator": "Purani Raghavan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:-Kiwi_-Actinidia_Deliciosa_-Fruit_-Green_(cropped).jpg"
+  },
+  {
+    "id": "andromeda-galaxy",
+    "title": "Andromeda Galaxy",
+    "tags": [
+      "galaxy",
+      "stars",
+      "night sky",
+      "astronomy",
+      "spiral"
+    ],
+    "category": "Space",
+    "src": "images/andromeda-galaxy.jpg",
+    "width": 850,
+    "height": 559,
+    "creator": "Adam Evans",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg"
+  },
+  {
+    "id": "moody-forest",
+    "title": "Moody Forest",
+    "tags": [
+      "forest",
+      "trees",
+      "fog",
+      "morning",
+      "sunlight",
+      "woodland"
+    ],
+    "category": "Nature",
+    "src": "images/moody-forest.jpg",
+    "width": 567,
+    "height": 850,
+    "creator": "Daniel Walker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misty_Forest_(155547261).jpeg"
+  },
+  {
+    "id": "green-sea-turtle",
+    "title": "Green Sea Turtle",
+    "tags": [
+      "turtle",
+      "ocean",
+      "reef",
+      "underwater",
+      "reptile",
+      "marine"
+    ],
+    "category": "Wildlife",
+    "src": "images/green-sea-turtle.jpg",
+    "width": 850,
+    "height": 478,
+    "creator": "Kris Mikael Krister",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Turtle_Chelonia_Mydas_(223128015).jpeg"
+  },
+  {
+    "id": "eiffel-tower",
+    "title": "The Eiffel Tower",
+    "tags": [
+      "Paris",
+      "France",
+      "tower",
+      "iron",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/eiffel-tower.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "ThePromenader",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_st-jacques_horz_jms.jpg"
+  },
+  {
+    "id": "dragon-fruit",
+    "title": "Dragon Fruit",
+    "tags": [
+      "fruit",
+      "seeds",
+      "tropical",
+      "pink",
+      "fresh"
+    ],
+    "category": "Food",
+    "src": "images/dragon-fruit.jpg",
+    "width": 850,
+    "height": 778,
+    "creator": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_fruit_(Sliced_pitayas)_in_China_(3).jpg"
+  },
+  {
+    "id": "saturn",
+    "title": "Saturn and Its Rings",
+    "tags": [
+      "Saturn",
+      "rings",
+      "planet",
+      "astronomy",
+      "solar system",
+      "Cassini"
+    ],
+    "category": "Space",
+    "src": "images/saturn.jpg",
+    "width": 850,
+    "height": 435,
+    "creator": "NASA/JPL/Space Science Institute",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg"
+  },
+  {
+    "id": "autumn-forest",
+    "title": "Autumn Forest",
+    "tags": [
+      "forest",
+      "trees",
+      "autumn",
+      "fall",
+      "foliage",
+      "orange"
+    ],
+    "category": "Nature",
+    "src": "images/autumn-forest.jpg",
+    "width": 850,
+    "height": 565,
+    "creator": "Marshall Reyher",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_Fall.jpg"
+  },
+  {
+    "id": "european-bee-eater",
+    "title": "European Bee-eater",
+    "tags": [
+      "birds",
+      "green",
+      "colorful",
+      "feathers",
+      "wildlife",
+      "beak"
+    ],
+    "category": "Wildlife",
+    "src": "images/european-bee-eater.jpg",
+    "width": 850,
+    "height": 566,
+    "creator": "Pierre Dalous",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merops_apiaster_04.jpg"
+  },
+  {
+    "id": "santorini",
+    "title": "Santorini’s Whitewashed Buildings",
+    "tags": [
+      "Greece",
+      "island",
+      "Mediterranean",
+      "domes",
+      "rooftops"
+    ],
+    "category": "Architecture",
+    "src": "images/santorini.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "blackberries",
+    "title": "Blackberries",
+    "tags": [
+      "fruit",
+      "berries",
+      "dark",
+      "summer"
+    ],
+    "category": "Food",
+    "src": "images/blackberries.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "David Wilmot",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ripe_and_unripe_blackberries_on_branch.jpg"
+  },
+  {
+    "id": "jupiter",
+    "title": "Jupiter",
+    "tags": [
+      "Jupiter",
+      "planet",
+      "atmosphere",
+      "NASA",
+      "solar system",
+      "clouds"
+    ],
+    "category": "Space",
+    "src": "images/jupiter.jpg",
+    "width": 407,
+    "height": 850,
+    "creator": "Kevin Gill from Los Angeles, CA, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Juno_Perijove_9_-_October_24_2017_(38731806201).jpg"
+  },
+  {
+    "id": "volcanic-lava",
+    "title": "Volcanic Lava",
+    "tags": [
+      "volcano",
+      "lava",
+      "red",
+      "geology",
+      "eruption"
+    ],
+    "category": "Nature",
+    "src": "images/volcanic-lava.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "© Giles Laurent, gileslaurent.com, License CC BY-SA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "snowy-owl",
+    "title": "Snowy Owl",
+    "tags": [
+      "birds",
+      "owl",
+      "white",
+      "feathers",
+      "wildlife",
+      "raptor"
+    ],
+    "category": "Wildlife",
+    "src": "images/snowy-owl.jpg",
+    "width": 850,
+    "height": 554,
+    "creator": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%BAho_nival_(Bubo_scandiacus),_Arcos_de_la_Frontera,_C%C3%A1diz,_Espa%C3%B1a,_2015-12-08,_DD_03.JPG"
+  },
+  {
+    "id": "guggenheim-bilbao",
+    "title": "Guggenheim Museum Bilbao",
+    "tags": [
+      "Spain",
+      "Bilbao",
+      "modern",
+      "museum",
+      "buildings",
+      "river"
+    ],
+    "category": "Architecture",
+    "src": "images/guggenheim-bilbao.jpg",
+    "width": 850,
+    "height": 568,
+    "creator": "PA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Guggenheim_aurore.jpg"
+  },
+  {
+    "id": "cherry-tomatoes",
+    "title": "Cherry Tomatoes",
+    "tags": [
+      "tomatoes",
+      "produce",
+      "vegetables",
+      "fresh",
+      "red"
+    ],
+    "category": "Food",
+    "src": "images/cherry-tomatoes.jpg",
+    "width": 637,
+    "height": 850,
+    "creator": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Cherry_Tomato_Salad.jpg"
+  },
+  {
+    "id": "mars",
+    "title": "Mars",
+    "tags": [
+      "Mars",
+      "red planet",
+      "solar system",
+      "planet",
+      "NASA",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/mars.jpg",
+    "width": 500,
+    "height": 500,
+    "creator": "NASA and The Hubble Heritage Team (STScI/AURA)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mars_Hubble.jpg"
+  },
+  {
+    "id": "cliffs-of-moher",
+    "title": "Cliffs of Moher",
+    "tags": [
+      "coast",
+      "cliffs",
+      "sea",
+      "ocean",
+      "Ireland",
+      "green"
+    ],
+    "category": "Nature",
+    "src": "images/cliffs-of-moher.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Moher_-_Into_the_Sunset_(49540453606).jpg"
+  },
+  {
+    "id": "polar-bear",
+    "title": "Polar Bear",
+    "tags": [
+      "bear",
+      "arctic",
+      "white",
+      "mammal",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/polar-bear.jpg",
+    "width": 850,
+    "height": 478,
+    "creator": "Andreas Weith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg"
+  },
+  {
+    "id": "machu-picchu",
+    "title": "Machu Picchu",
+    "tags": [
+      "Peru",
+      "Inca",
+      "stone",
+      "ruins",
+      "mountains",
+      "landscapes"
+    ],
+    "category": "Architecture",
+    "src": "images/machu-picchu.jpg",
+    "width": 850,
+    "height": 830,
+    "creator": "Martin St-Amant (S23678)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg"
+  },
+  {
+    "id": "red-peppers",
+    "title": "Red Peppers",
+    "tags": [
+      "vegetables",
+      "peppers",
+      "fresh",
+      "red"
+    ],
+    "category": "Food",
+    "src": "images/red-peppers.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "AntanO",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg"
+  },
+  {
+    "id": "pluto",
+    "title": "Pluto",
+    "tags": [
+      "Pluto",
+      "dwarf planet",
+      "NASA",
+      "solar system",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/pluto.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg"
+  },
+  {
+    "id": "basalt-coast",
+    "title": "Basalt Coast",
+    "tags": [
+      "coast",
+      "sea",
+      "rocks",
+      "basalt",
+      "Northern Ireland",
+      "geology"
+    ],
+    "category": "Nature",
+    "src": "images/basalt-coast.jpg",
+    "width": 850,
+    "height": 563,
+    "creator": "Chmee2",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG"
+  },
+  {
+    "id": "red-panda",
+    "title": "Red Panda",
+    "tags": [
+      "panda",
+      "red",
+      "trees",
+      "mammals",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/red-panda.jpg",
+    "width": 850,
+    "height": 692,
+    "creator": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_-_Karlsruhe_Zoo_01.jpg"
+  },
+  {
+    "id": "bridge-of-sighs",
+    "title": "Bridge of Sighs",
+    "tags": [
+      "Italy",
+      "Venice",
+      "bridge",
+      "canal",
+      "stone"
+    ],
+    "category": "Architecture",
+    "src": "images/bridge-of-sighs.jpg",
+    "width": 850,
+    "height": 542,
+    "creator": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonio_Contin_-_Ponte_dei_sospiri_(Venice).jpg"
+  },
+  {
+    "id": "coffee-beans",
+    "title": "Coffee Beans",
+    "tags": [
+      "coffee",
+      "beans",
+      "roasted",
+      "brown",
+      "drinks"
+    ],
+    "category": "Food",
+    "src": "images/coffee-beans.jpg",
+    "width": 850,
+    "height": 568,
+    "creator": "Eptalon",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffeebeans.png"
+  },
+  {
+    "id": "neptune",
+    "title": "Neptune",
+    "tags": [
+      "Neptune",
+      "blue planet",
+      "NASA",
+      "solar system",
+      "planet"
+    ],
+    "category": "Space",
+    "src": "images/neptune.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "NASA / JPL / Voyager-ISS / Aster Cowart",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neptune_-_Voyager_2_(29347980845)_flatten_crop.jpg"
+  },
+  {
+    "id": "orangutan",
+    "title": "Orangutan",
+    "tags": [
+      "apes",
+      "primates",
+      "mammals",
+      "orange",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/orangutan.jpg",
+    "width": 850,
+    "height": 563,
+    "creator": "Ridwan0810",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orangutan_Kalimantan.jpg"
+  },
+  {
+    "id": "brandenburg-gate",
+    "title": "Brandenburg Gate",
+    "tags": [
+      "Berlin",
+      "Germany",
+      "gate",
+      "columns",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/brandenburg-gate.jpg",
+    "width": 850,
+    "height": 426,
+    "creator": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts_2012-07.jpg"
+  },
+  {
+    "id": "cappuccino",
+    "title": "Cappuccino",
+    "tags": [
+      "coffee",
+      "café",
+      "milk",
+      "drinks",
+      "foam"
+    ],
+    "category": "Food",
+    "src": "images/cappuccino.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Frettie",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappuccino_with_latte_art_on_Coffee_Right_in_Brno,_Brno-City_District.jpg"
+  },
+  {
+    "id": "milky-way",
+    "title": "Milky Way Above Pedra Azul",
+    "tags": [
+      "Milky Way",
+      "night sky",
+      "stars",
+      "Brazil",
+      "astrophotography"
+    ],
+    "category": "Space",
+    "src": "images/milky-way.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "EduardoMSNeves",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedra_Azul_Milky_Way.jpg"
+  },
+  {
+    "id": "giant-sequoias",
+    "title": "Giant Sequoia",
+    "tags": [
+      "forest",
+      "giant trees",
+      "sequoia",
+      "California",
+      "woodland"
+    ],
+    "category": "Nature",
+    "src": "images/giant-sequoias.jpg",
+    "width": 311,
+    "height": 850,
+    "creator": "Tuxyso / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_sequoia_in_Sequoia_National_Park_2013.jpg"
+  },
+  {
+    "id": "giraffe",
+    "title": "Giraffe",
+    "tags": [
+      "giraffe",
+      "safari",
+      "africa",
+      "mammals",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/giraffe.jpg",
+    "width": 567,
+    "height": 850,
+    "creator": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makalali_Game_Reserve_(ZA),_Giraffe_--_2024_--_1132.jpg"
+  },
+  {
+    "id": "kyoto-pagoda",
+    "title": "Kyoto Pagoda",
+    "tags": [
+      "Japan",
+      "Kyoto",
+      "pagoda",
+      "temple",
+      "city"
+    ],
+    "category": "Architecture",
+    "src": "images/kyoto-pagoda.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"
+  },
+  {
+    "id": "sourdough-bread",
+    "title": "Sourdough Bread",
+    "tags": [
+      "bread",
+      "baking",
+      "loaf",
+      "crust"
+    ],
+    "category": "Food",
+    "src": "images/sourdough-bread.jpg",
+    "width": 850,
+    "height": 566,
+    "creator": "Dana Hutchinson",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sourdough_Loaf_(217346645).jpeg"
+  },
+  {
+    "id": "aurora",
+    "title": "Aurora Borealis",
+    "tags": [
+      "aurora",
+      "northern lights",
+      "night sky",
+      "green",
+      "Alaska"
+    ],
+    "category": "Space",
+    "src": "images/aurora.jpg",
+    "width": 850,
+    "height": 554,
+    "creator": "United States Air Force photo by Senior Airman Joshua Strang",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+  },
+  {
+    "id": "vernal-fall",
+    "title": "Vernal Fall",
+    "tags": [
+      "waterfall",
+      "rainbow",
+      "river",
+      "forest",
+      "rocks",
+      "Yosemite",
+      "California"
+    ],
+    "category": "Nature",
+    "src": "images/vernal-fall.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "God of War at the English-language Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vernal_Falls_Rainbow.jpg"
+  },
+  {
+    "id": "lion",
+    "title": "African Lion",
+    "tags": [
+      "lion",
+      "cats",
+      "mane",
+      "safari",
+      "mammals",
+      "africa"
+    ],
+    "category": "Wildlife",
+    "src": "images/lion.jpg",
+    "width": 708,
+    "height": 850,
+    "creator": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"
+  },
+  {
+    "id": "budapest-parliament",
+    "title": "Hungarian Parliament Building",
+    "tags": [
+      "Hungary",
+      "Budapest",
+      "parliament",
+      "river",
+      "landmarks"
+    ],
+    "category": "Architecture",
+    "src": "images/budapest-parliament.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Hungarian_Parliament_Building_20150823.jpg"
+  },
+  {
+    "id": "croissants",
+    "title": "Croissants",
+    "tags": [
+      "bread",
+      "baking",
+      "pastry",
+      "breakfast"
+    ],
+    "category": "Food",
+    "src": "images/croissants.jpg",
+    "width": 850,
+    "height": 568,
+    "creator": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freshly_baked_pastries_with_coffee_and_cookies_on_a_table.jpg"
+  },
+  {
+    "id": "total-solar-eclipse",
+    "title": "Total Solar Eclipse",
+    "tags": [
+      "eclipse",
+      "Sun",
+      "Moon",
+      "night sky",
+      "corona"
+    ],
+    "category": "Space",
+    "src": "images/total-solar-eclipse.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "NASA Armstrong Flight Research Center / NASA/Carla Thomas",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(AFRC2017-0233-008).jpg"
+  },
+  {
+    "id": "wadden-sea",
+    "title": "Wadden Sea",
+    "tags": [
+      "sea",
+      "coast",
+      "aerial",
+      "ocean",
+      "wetland"
+    ],
+    "category": "Nature",
+    "src": "images/wadden-sea.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Jeroen Komen from Utrecht, Netherlands",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Low_tide_in_the_Waddenzee_(10766478373).jpg"
+  },
+  {
+    "id": "jellyfish",
+    "title": "Jellyfish",
+    "tags": [
+      "ocean",
+      "underwater",
+      "jellyfish",
+      "marine",
+      "sea"
+    ],
+    "category": "Wildlife",
+    "src": "images/jellyfish.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Peter Southwood",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_close-up_shot_of_a_Chrysaora_agulhensis_swimming_in_the_deep_blue_ocean.jpg"
+  },
+  {
+    "id": "st-basils-cathedral",
+    "title": "Saint Basil’s Cathedral",
+    "tags": [
+      "Moscow",
+      "Russia",
+      "cathedral",
+      "church",
+      "domes"
+    ],
+    "category": "Architecture",
+    "src": "images/st-basils-cathedral.jpg",
+    "width": 710,
+    "height": 850,
+    "creator": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow_July_2011-4a.jpg"
+  },
+  {
+    "id": "margherita-pizza",
+    "title": "Margherita Pizza",
+    "tags": [
+      "pizza",
+      "Italian",
+      "tomatoes",
+      "cheese",
+      "basil"
+    ],
+    "category": "Food",
+    "src": "images/margherita-pizza.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Arnaud 25",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza_Margherita_01.jpg"
+  },
+  {
+    "id": "lunar-eclipse",
+    "title": "Total Lunar Eclipse",
+    "tags": [
+      "lunar eclipse",
+      "Moon",
+      "red",
+      "night sky",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/lunar-eclipse.jpg",
+    "width": 850,
+    "height": 566,
+    "creator": "NASA Glenn Research Center / NASA/Jordan Cochran",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Total_Lunar_Eclipse_%26_Blood_Moon_2025_(GRC-2025-C-01611).jpg"
+  },
+  {
+    "id": "rice-terraces",
+    "title": "Rice Terraces",
+    "tags": [
+      "mountains",
+      "green",
+      "hills",
+      "fields",
+      "agriculture",
+      "rice"
+    ],
+    "category": "Nature",
+    "src": "images/rice-terraces.jpg",
+    "width": 850,
+    "height": 568,
+    "creator": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longsheng_Rice_Terraces_November_2017_014.jpg"
+  },
+  {
+    "id": "monarch-butterfly",
+    "title": "Monarch Butterfly",
+    "tags": [
+      "butterfly",
+      "pollinators",
+      "insects",
+      "wings",
+      "orange"
+    ],
+    "category": "Wildlife",
+    "src": "images/monarch-butterfly.jpg",
+    "width": 795,
+    "height": 850,
+    "creator": "Thomas Bresson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Danaus_plexippus_(by)_(3).jpg"
+  },
+  {
+    "id": "alhambra",
+    "title": "The Alhambra",
+    "tags": [
+      "Spain",
+      "Granada",
+      "palace",
+      "arches",
+      "courtyard"
+    ],
+    "category": "Architecture",
+    "src": "images/alhambra.jpg",
+    "width": 850,
+    "height": 472,
+    "creator": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra_-_Palacio_de_Carlos_V.jpg"
+  },
+  {
+    "id": "sushi",
+    "title": "Sushi",
+    "tags": [
+      "sushi",
+      "rice",
+      "Japan",
+      "seafood",
+      "meal"
+    ],
+    "category": "Food",
+    "src": "images/sushi.jpg",
+    "width": 850,
+    "height": 336,
+    "creator": "Bobak Ha'Eri",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-1227-BarMasa-Sushi.jpg"
+  },
+  {
+    "id": "lunar-footprint",
+    "title": "Footprint on the Moon",
+    "tags": [
+      "Moon",
+      "Apollo",
+      "exploration",
+      "astronauts",
+      "NASA"
+    ],
+    "category": "Space",
+    "src": "images/lunar-footprint.jpg",
+    "width": 843,
+    "height": 850,
+    "creator": "NASA / Buzz Aldrin",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg"
+  },
+  {
+    "id": "lupin-bloom",
+    "title": "Lupin Bloom",
+    "tags": [
+      "flowers",
+      "bloom",
+      "lupins",
+      "lake",
+      "purple",
+      "New Zealand"
+    ],
+    "category": "Nature",
+    "src": "images/lupin-bloom.jpg",
+    "width": 597,
+    "height": 850,
+    "creator": "Vincent60030",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lupin_Lake_Tekapo.jpg"
+  },
+  {
+    "id": "zebra",
+    "title": "Plains Zebra",
+    "tags": [
+      "zebra",
+      "stripes",
+      "africa",
+      "safari",
+      "mammals"
+    ],
+    "category": "Wildlife",
+    "src": "images/zebra.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plains_zebras_(Equus_quagga)_Maputo.jpg"
+  },
+  {
+    "id": "angkor-wat",
+    "title": "Angkor Wat",
+    "tags": [
+      "Cambodia",
+      "temple",
+      "reflection",
+      "landmarks",
+      "ruins"
+    ],
+    "category": "Architecture",
+    "src": "images/angkor-wat.jpg",
+    "width": 850,
+    "height": 429,
+    "creator": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
+  },
+  {
+    "id": "ramen",
+    "title": "Ramen",
+    "tags": [
+      "ramen",
+      "noodles",
+      "soup",
+      "Japan",
+      "meal"
+    ],
+    "category": "Food",
+    "src": "images/ramen.jpg",
+    "width": 637,
+    "height": 850,
+    "creator": "Gatorfan252525",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bowl_of_tonkotsu_ramen_at_Ichiran_in_Tokyo_in_July_2026.jpg"
+  },
+  {
+    "id": "space-station",
+    "title": "International Space Station",
+    "tags": [
+      "ISS",
+      "spacecraft",
+      "orbit",
+      "astronauts",
+      "NASA"
+    ],
+    "category": "Space",
+    "src": "images/space-station.jpg",
+    "width": 850,
+    "height": 542,
+    "creator": "NASA/Crew of STS-132",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg"
+  },
+  {
+    "id": "bisti-badlands",
+    "title": "Bisti Badlands",
+    "tags": [
+      "desert",
+      "rocks",
+      "sandstone",
+      "erosion",
+      "New Mexico"
+    ],
+    "category": "Nature",
+    "src": "images/bisti-badlands.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Bureau of Land Management",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bisti-De-Na-Zin_Wilderness_(9440660029).jpg"
+  },
+  {
+    "id": "golden-eagle",
+    "title": "Golden Eagle",
+    "tags": [
+      "birds",
+      "raptor",
+      "eagle",
+      "feathers",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/golden-eagle.jpg",
+    "width": 850,
+    "height": 464,
+    "creator": "© Giles Laurent, gileslaurent.com, License CC BY-SA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:001_Wild_Golden_Eagle_and_Majinghorn_Pfyn-Finges_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "hawa-mahal",
+    "title": "Hawa Mahal",
+    "tags": [
+      "India",
+      "Jaipur",
+      "palace",
+      "pink",
+      "facade"
+    ],
+    "category": "Architecture",
+    "src": "images/hawa-mahal.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+  },
+  {
+    "id": "pancakes",
+    "title": "Pancakes",
+    "tags": [
+      "pancakes",
+      "breakfast",
+      "berries",
+      "sweet"
+    ],
+    "category": "Food",
+    "src": "images/pancakes.jpg",
+    "width": 850,
+    "height": 638,
+    "creator": "Sorah Fukumori",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maplewood_Kitchen_Cincinnati_Oh_(184539551).jpeg"
+  },
+  {
+    "id": "shuttle-launch",
+    "title": "Space Shuttle Launch",
+    "tags": [
+      "rocket",
+      "launch",
+      "NASA",
+      "spacecraft",
+      "exploration"
+    ],
+    "category": "Space",
+    "src": "images/shuttle-launch.jpg",
+    "width": 850,
+    "height": 522,
+    "creator": "Bill Ingalls",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_at_launch_of_STS-135.jpg"
+  },
+  {
+    "id": "hawaiian-coast",
+    "title": "Hawaiian Coast",
+    "tags": [
+      "coast",
+      "ocean",
+      "cliffs",
+      "Hawaii",
+      "islands",
+      "mountains"
+    ],
+    "category": "Nature",
+    "src": "images/hawaiian-coast.jpg",
+    "width": 850,
+    "height": 566,
+    "creator": "Jeff Kubina",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Na_Pali_Coast,_Kauai,_Hawaii.jpg"
+  },
+  {
+    "id": "bottlenose-dolphin",
+    "title": "Bottlenose Dolphin",
+    "tags": [
+      "dolphin",
+      "ocean",
+      "sea",
+      "mammals",
+      "marine"
+    ],
+    "category": "Wildlife",
+    "src": "images/bottlenose-dolphin.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "great-wall-of-china",
+    "title": "The Great Wall of China",
+    "tags": [
+      "China",
+      "wall",
+      "mountains",
+      "landmarks",
+      "stone"
+    ],
+    "category": "Architecture",
+    "src": "images/great-wall-of-china.jpg",
+    "width": 850,
+    "height": 545,
+    "creator": "© CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg"
+  },
+  {
+    "id": "macarons",
+    "title": "Macarons",
+    "tags": [
+      "dessert",
+      "pastry",
+      "cookies",
+      "French",
+      "sweet"
+    ],
+    "category": "Food",
+    "src": "images/macarons.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_(B),_Macarons_--_2018_--_8475.jpg"
+  },
+  {
+    "id": "orion-nebula",
+    "title": "Orion Nebula",
+    "tags": [
+      "nebula",
+      "stars",
+      "night sky",
+      "Hubble",
+      "Orion",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/orion-nebula.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+  },
+  {
+    "id": "lavender-fields",
+    "title": "Lavender Fields",
+    "tags": [
+      "flowers",
+      "field",
+      "France",
+      "purple",
+      "summer"
+    ],
+    "category": "Nature",
+    "src": "images/lavender-fields.jpg",
+    "width": 850,
+    "height": 619,
+    "creator": "Andyblind",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lavender_field.jpg"
+  },
+  {
+    "id": "emperor-penguin",
+    "title": "Emperor Penguin",
+    "tags": [
+      "birds",
+      "antarctica",
+      "ice",
+      "penguin",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/emperor-penguin.jpg",
+    "width": 850,
+    "height": 565,
+    "creator": "Christopher Michel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg"
+  },
+  {
+    "id": "petra",
+    "title": "The Treasury at Petra",
+    "tags": [
+      "Jordan",
+      "stone",
+      "ancient",
+      "facade",
+      "sandstone"
+    ],
+    "category": "Architecture",
+    "src": "images/petra.jpg",
+    "width": 850,
+    "height": 777,
+    "creator": "Faraheed",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petra_,_Al-Khazneh_2.jpg"
+  },
+  {
+    "id": "ice-cream",
+    "title": "Ice Cream",
+    "tags": [
+      "dessert",
+      "ice cream",
+      "sweet",
+      "cold"
+    ],
+    "category": "Food",
+    "src": "images/ice-cream.jpg",
+    "width": 637,
+    "height": 850,
+    "creator": "Reema Jalihal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamun_Ice_cream_in_waffle_cones.jpg"
+  },
+  {
+    "id": "helix-nebula",
+    "title": "Helix Nebula",
+    "tags": [
+      "nebula",
+      "stars",
+      "night sky",
+      "Hubble",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/helix-nebula.jpg",
+    "width": 788,
+    "height": 850,
+    "creator": "NASA, ESA, C.R. O'Dell (Vanderbilt University), M. Meixner and P. McCullough (STScI)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg"
+  },
+  {
+    "id": "sunset-at-the-beach",
+    "title": "Sunset at the Beach",
+    "tags": [
+      "sunset",
+      "beach",
+      "ocean",
+      "sea",
+      "waves",
+      "evening"
+    ],
+    "category": "Nature",
+    "src": "images/sunset-at-the-beach.jpg",
+    "width": 850,
+    "height": 501,
+    "creator": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rapanui_Rock_during_sunset,_Sumner,_Christchurch,_New_Zealand.jpg"
+  },
+  {
+    "id": "lynx",
+    "title": "Eurasian Lynx",
+    "tags": [
+      "lynx",
+      "cats",
+      "mammals",
+      "fur",
+      "kitten",
+      "wildlife"
+    ],
+    "category": "Wildlife",
+    "src": "images/lynx.jpg",
+    "width": 850,
+    "height": 567,
+    "creator": "Bernard Landgraf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lynx_kitten.jpg"
+  },
+  {
+    "id": "big-ben",
+    "title": "Big Ben",
+    "tags": [
+      "London",
+      "UK",
+      "tower",
+      "clock",
+      "landmarks",
+      "river"
+    ],
+    "category": "Architecture",
+    "src": "images/big-ben.jpg",
+    "width": 850,
+    "height": 576,
+    "creator": "© User:Colin / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunset_-_2014-10-27_17-30.jpg"
+  },
+  {
+    "id": "tacos",
+    "title": "Tacos",
+    "tags": [
+      "Mexico",
+      "tortilla",
+      "dinner",
+      "street food"
+    ],
+    "category": "Food",
+    "src": "images/tacos.jpg",
+    "width": 850,
+    "height": 850,
+    "creator": "Bex Walton",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_from_Cocuyos.jpg"
+  },
+  {
+    "id": "sombrero-galaxy",
+    "title": "Sombrero Galaxy",
+    "tags": [
+      "galaxy",
+      "stars",
+      "night sky",
+      "Hubble",
+      "astronomy"
+    ],
+    "category": "Space",
+    "src": "images/sombrero-galaxy.jpg",
+    "width": 850,
+    "height": 476,
+    "creator": "NASA/ESA and The Hubble Heritage Team (STScI/AURA)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M104_ngc4594_sombrero_galaxy_hi-res.jpg"
+  }
+]

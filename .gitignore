@@ -1,0 +1,4 @@
+.omx/
+/.venv/
+/.photo-search/
+__pycache__/

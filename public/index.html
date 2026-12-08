@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find and download openly licensed photos by describing what you want to see.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Photo Search</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="site-header frame">
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true"></span>Photo Search</a>
+    <a class="browse-link" href="#collection">Browse collection <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main class="frame">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="images/moraine-lake.jpg" alt="" width="1280" height="960" fetchpriority="high">
+      <div class="hero-content">
+        <h1 id="hero-title">Find photos<br>by words</h1>
+        <p>Describe a scene to find openly licensed photos.</p>
+
+        <form id="search-form" class="search-form" role="search" aria-label="Photo search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <label class="visually-hidden" for="query">Search photos</label>
+          <input type="search" id="query" maxlength="160" autocomplete="off" placeholder="Describe a photo">
+          <button type="button" id="clear-query" class="clear-query" aria-label="Clear search" hidden>×</button>
+          <button type="submit" class="search-submit">Search</button>
+        </form>
+
+        <div class="suggestions" aria-label="Example searches">
+          <span>Try</span>
+          <button type="button" data-query="Snowy peaks reflected in a lake">Snowy peaks</button>
+          <button type="button" data-query="A bird perched on a branch">Perched bird</button>
+          <button type="button" data-query="A white domed palace with four towers">Domed palace</button>
+        </div>
+      </div>
+      <a class="hero-credit" href="https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg" target="_blank" rel="noopener noreferrer">Moraine Lake · Gorgo <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div>
+          <h2 id="collection-title" tabindex="-1">Photo collection</h2>
+          <p id="result-count" role="status" aria-atomic="true">Loading photos…</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Photo categories"></div>
+      </div>
+      <div class="photo-grid" id="photo-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h3 id="empty-heading">No photos found</h3>
+        <p id="empty-message">Try a different description or category.</p>
+        <button type="button" class="secondary-button" id="reset-search">Reset search and filters</button>
+        <button type="button" class="secondary-button" id="retry-search" hidden>Retry search</button>
+      </div>
+      <noscript><p>Enable JavaScript to search the photo collection.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer frame">
+    <p>Each photo includes its creator, source, and license.</p>
+  </footer>
+
+  <template id="card-template">
+    <article class="photo-card">
+      <button type="button" class="card-button">
+        <img class="card-image" alt="" decoding="async">
+        <span class="card-details">
+          <span>
+            <span class="card-category"></span>
+            <span class="card-title"></span>
+          </span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </span>
+      </button>
+    </article>
+  </template>
+
+  <dialog id="photo-details" class="photo-dialog" aria-labelledby="photo-title">
+    <div class="detail-header">
+      <div>
+        <p id="photo-category" class="card-category"></p>
+        <h2 id="photo-title"></h2>
+      </div>
+      <form method="dialog"><button type="submit" class="close-dialog" aria-label="Close photo details" autofocus>×</button></form>
+    </div>
+    <img id="detail-image" class="detail-image" alt="">
+    <div class="detail-body">
+      <p id="photo-creator"></p>
+      <p><a id="photo-license" target="_blank" rel="noopener noreferrer"></a></p>
+      <div class="detail-actions">
+        <a id="photo-download" class="primary-button" download>Download photo <span aria-hidden="true">↓</span></a>
+        <a id="photo-source" class="secondary-button" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
