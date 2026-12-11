@@ -11,18 +11,19 @@ from torch.nn.functional import normalize
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL_ID = "laion/CLIP-ViT-B-32-laion2B-s34B-b79K"
-MODEL_REVISION = "1a25a446712ba5ee05982a381eed697ef9b435cf"
+MODEL_ID = "google/siglip2-base-patch16-224"
+MODEL_REVISION = "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2"
 INDEX_VERSION = 1
 BATCH_SIZE = 8
 RESULT_LIMIT = 20
-MIN_SIMILARITY = 0.20
-LOCAL_MODEL = ROOT / ".photo-search" / f"clip-{MODEL_REVISION}"
+# This cutoff is tuned for the pinned model and gallery.
+MIN_SIMILARITY = 0.07
+LOCAL_MODEL = ROOT / ".photo-search" / f"siglip2-{MODEL_REVISION}"
 
 
-class ClipEncoder:
+class SiglipEncoder:
     def __init__(self):
-        from transformers import CLIPModel, CLIPProcessor
+        from transformers import AutoTokenizer, SiglipImageProcessor, SiglipModel
 
         torch.set_num_threads(min(4, os.cpu_count() or 1))
         source = MODEL_ID
@@ -30,9 +31,10 @@ class ClipEncoder:
         if (LOCAL_MODEL / "model.safetensors").is_file():
             source = str(LOCAL_MODEL)
             options = {"local_files_only": True}
-        self.processor = CLIPProcessor.from_pretrained(source, use_fast=False, **options)
-        self.model = CLIPModel.from_pretrained(source, use_safetensors=True, **options).eval()
-        self.dimensions = self.model.config.projection_dim
+        self.image_processor = SiglipImageProcessor.from_pretrained(source, **options)
+        self.tokenizer = AutoTokenizer.from_pretrained(source, use_fast=True, **options)
+        self.model = SiglipModel.from_pretrained(source, use_safetensors=True, **options).eval()
+        self.dimensions = self.model.config.vision_config.hidden_size
         self.text_lock = Lock()
 
     @torch.inference_mode()
@@ -42,14 +44,14 @@ class ClipEncoder:
             with Image.open(path) as image:
                 images.append(ImageOps.exif_transpose(image).convert("RGB"))
 
-        inputs = self.processor(images=images, return_tensors="pt")
+        inputs = self.image_processor(images=images, return_tensors="pt")
         return self.model.get_image_features(**inputs).float()
 
     @torch.inference_mode()
     def encode_text(self, query):
         with self.text_lock:
-            inputs = self.processor(
-                text=[f"a photo of {query}"], truncation=True,
+            inputs = self.tokenizer(
+                [query.lower()], padding="max_length", truncation=True,
                 max_length=self.model.config.text_config.max_position_embeddings,
                 return_tensors="pt",
             )
@@ -67,11 +69,11 @@ class SemanticSearch:
         if any(not path.is_relative_to(image_dir) or not path.is_file() for path in paths):
             raise ValueError("Photo catalog references a missing or invalid image")
 
-        self.encoder = encoder if encoder is not None else ClipEncoder()
+        self.encoder = encoder if encoder is not None else SiglipEncoder()
         fingerprint = self._fingerprint(paths)
         vectors = self._read_index(cache_path, fingerprint)
         if vectors is None:
-            print(f"Indexing {len(paths)} photos with CLIP…", flush=True)
+            print(f"Indexing {len(paths)} photos…", flush=True)
             batches = [self.encoder.encode_images(paths[start:start + BATCH_SIZE]) for start in range(0, len(paths), BATCH_SIZE)]
             vectors = normalize(torch.cat(batches), dim=1)
             self._write_index(cache_path, fingerprint, vectors)

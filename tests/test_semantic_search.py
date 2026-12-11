@@ -1,4 +1,5 @@
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -77,3 +78,15 @@ class SemanticSearchTests(unittest.TestCase):
         search = self.make_search(encoder)
         self.assertTrue(encoder.image_batches)
         self.assertEqual(search.search("water reflection", "All")[0], "lake")
+
+
+@unittest.skipUnless(os.environ.get("PHOTO_SEARCH_TEST_MODEL") == "1", "requires the local retrieval model")
+class GalleryRetrievalTests(unittest.TestCase):
+    def test_chinese_queries_retrieve_the_right_subjects(self):
+        search = SemanticSearch()
+        for query in ("乌龟", "海龜"):
+            with self.subTest(query=query):
+                results = search.search(query, "All")
+                self.assertEqual(results[:1], ["green-sea-turtle"])
+                self.assertNotIn("ice-cream", results)
+        self.assertEqual(search.search("冰淇淋", "All")[:1], ["ice-cream"])
